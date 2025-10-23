@@ -1,0 +1,11 @@
+ID,Name,Age,Salary,Department,Start_Date,Remote_Work,Performance,Notes
+101,Alice,29,72000,Engineering,2022-01-15,TRUE,8.5,Excellent Progress
+102,Bob,35,65000,Sales,2020-05-23,FALSE,,Pending Review
+103,Charlie,,58000,HR,2019-07-01,TRUE,7,Maternity Leave
+104,David,42,89000,Engineering,2018-11-30,FALSE,9.2,Senior Specialist
+105,Eve,28,,Marketing,2023-03-10,TRUE,6.5,New Hire
+106,Frank,33,76000,Sales,2021-09-01,,7.8,
+107,Grace,40,67000,HR,2021-09-01,FALSE,8,Missing Start Date
+108,Henry,31,81000,Engineering,2022-10-05,TRUE,8.1,Excellent Skills
+109,Isabel,27,70000,Marketing,2020-04-10,FALSE,7.5,Recent Award Winner
+110,Jack,50,96000,Management,2015-03-01,FALSE,9.8,Outstanding Leader
